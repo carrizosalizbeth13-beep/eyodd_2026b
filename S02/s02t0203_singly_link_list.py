@@ -177,7 +177,7 @@ def main():
     #borrando el primer nodo de la lista
     del_value = my_list.delete_by_value("Eggs")
     if del_value is not None:
-        print(" ✅ Se borro exitosamnete el valor {del_value} ")
+       print( f" ✅ Se borro exitosamnete el valor {del_value} ")
     else :
         print(" 😭 Nose encontro valor a borrar")
     print("_________")
