@@ -48,7 +48,7 @@ class SinglyList:
         if index < 1 or index > self.size + 1:
             raise IndexError(f"Indice {index} fuera de rango")
 
-        #crear un nuevo nod
+        #crear un nuevo nodo
         new_node = Node(data)
 
         #Insertar al inicio
